@@ -244,7 +244,6 @@ A mobile app, an API, a web product or an architecture to shape? Write to me:
 ### 📊 GitHub
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=MoussaNdaodev&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=6366F1&text_color=C9D1D9" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoussaNdaodev&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=MoussaNdaodev&hide_border=true&background=0D1117&ring=38BDF8&fire=6366F1&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
 
