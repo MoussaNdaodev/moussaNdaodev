@@ -45,8 +45,8 @@ Développeur **Mobile Flutter** et **Full-Stack Web** basé à Dakar, avec **plu
 | 💼 **Poste actuel** | Développeur Mobile Flutter chez **MLouma** (Dakar) |
 | 🚀 **En parallèle** | Fondateur & Développeur Full-Stack, **Ecosys IT Service** |
 | 🎯 **Spécialité** | Applications **offline-first**, API REST, UI/UX soignée |
-| 🎓 **Formation** | Licence 3 **ESMT** · Master **M-ISI** (janvier 2027) |
-| 🏆 **Distinction** | Major de promotion **DISEP** (2022–2024) |
+| 🎓 **Formation** | Licence **ESMT** (Télécoms & Informatique) · Master **M-ISI** (janvier 2027) |
+| 🏆 **Distinction** | Major de la 11ᵉ promotion **DISEP**, ISEP de Thiès (2022–2024) |
 | ☁️ **Cap** | Ingénieur **Cloud & DevOps** (Docker, CI/CD, Azure / AWS) |
 
 ## 🧭 Ma méthode
@@ -61,51 +61,61 @@ Développeur **Mobile Flutter** et **Full-Stack Web** basé à Dakar, avec **plu
 ## 🛠️ Stack technique
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,react,ts,js,tailwind,html,css&theme=dark" alt="Flutter, Dart, Kotlin, React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,angular,react,ts,js,tailwind,bootstrap&theme=dark" alt="Flutter, Dart, Firebase, Angular, React, TypeScript, JavaScript, Tailwind CSS, Bootstrap" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=laravel,php,python,django,java,mysql,redis,docker,githubactions,azure,linux,git,figma&theme=dark" alt="Laravel, PHP, Python, Django, Java, MySQL, Redis, Docker, GitHub Actions, Azure, Linux, Git, Figma" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,spring,django,nodejs,mysql,postgres,mongodb,redis,docker,githubactions,linux,git,figma,wordpress&theme=dark" alt="Laravel, PHP, Spring Boot, Django, Node.js, MySQL, PostgreSQL, MongoDB, Redis, Docker, GitHub Actions, Linux, Git, Figma, WordPress" />
 </p>
 
 | Domaine | Technologies |
 |---|---|
-| **Mobile** | Flutter, Dart, architectures offline-first, publication Google Play & App Store, Capacitor |
-| **Backend** | Laravel (API REST, Sanctum, files d'attente), PHP, Django, Java / JEE |
-| **Frontend** | React, TypeScript, Tailwind CSS, PWA |
-| **Données** | MySQL, TiDB, SQLite, Redis |
+| **Mobile** | Flutter, Dart, Firebase, Provider / Riverpod, architectures offline-first, publication Google Play & App Store |
+| **Backend** | Laravel (API REST, Sanctum, files d'attente), PHP, Spring Boot, Django, Node.js |
+| **Frontend** | Angular, React, TypeScript, JavaScript, Tailwind CSS, Bootstrap, PWA |
+| **Données** | MySQL, PostgreSQL, MongoDB, TiDB, Redis |
 | **DevOps** | Docker & Compose, GitHub Actions (CI), Caddy / Traefik, Dokploy, Vercel, Laravel Cloud, VPS Linux |
-| **Qualité** | Pest / PHPUnit, Vitest, Playwright, analyse statique (Larastan), ESLint |
-| **Conception** | UML, MERISE, Figma |
+| **Qualité** | Pest / PHPUnit, Vitest, Playwright, SonarQube, analyse statique (Larastan) |
+| **Conception & méthode** | UML, MERISE, Figma, Agile (Scrum), Git (GitHub / GitLab) |
+| **CMS** | WordPress, Joomla |
 
 ## 💼 Parcours professionnel
 
 **Développeur Mobile Flutter · MLouma** — *2025 → aujourd'hui · Dakar*
-- Conception, développement et maintenance d'applications Flutter en production : **XamSambay**, **ANCAR**, **Nawetane Social Solidaire**, **Réseaux AVECs du Sénégal**.
-- Architectures offline-first, intégration d'API REST, publication sur Google Play et App Store.
+- **XamSambay (Mlouma)** : développement et maintenance de la plateforme qui relie producteurs et acheteurs agricoles (prix du marché, géolocalisation, commandes, boutique en ligne, chatbot).
+- **ANCAR** : architecture offline-first avec synchronisation, moteur de diagnostic et de notation agricole, cartographie interactive, export PDF.
+- **Nawetane Social Solidaire** : streaming de matchs en direct, commentaires temps réel (WebSocket), notifications push (Firebase), abonnements.
+- **Réseaux AVECs du Sénégal** : refonte de la gestion des AVECs, du tableau de bord et de l'authentification OTP.
+- Refonte d'interfaces et design responsive, architectures modulaires, intégration d'API Laravel, publication Android & iOS.
 - Missions de terrain au Sénégal : déploiement, formation des utilisateurs et tests en conditions réelles (ANCAR).
 
 **Fondateur & Développeur Full-Stack · Ecosys IT Service** — *décembre 2025 → aujourd'hui*
 - Solutions web et mobiles sur mesure pour des clients, de l'analyse du besoin à la mise en production.
 
-**Développeur PHP / Laravel · Defar Sci (Rose Dieng Lab)** — *2024*
+**Développeur web Laravel / PHP / Angular · Defar Sci (Rose Dieng Lab)** — *février → août 2024*
 - Développement de **DefarFeedBack**, application interne (Laravel + API REST), qui a accéléré la prise de décision d'environ **30 %**.
 - Accompagnement technique de 5 étudiants en PHP et JavaScript pour leurs mémoires de Licence.
+- Développement et optimisation d'un site WordPress pour un client.
 
 ## 🚀 Projets phares
 
 > La plupart de mes projets sont réalisés pour des employeurs ou des clients : leur code source est privé.
 
-| Projet | Description | Stack |
-|---|---|---|
-| **MyISEP** | Plateforme de gestion des enseignements d'un institut : emplois du temps, pointage des présences (y compris hors ligne), notes, bulletins, devoirs. Multi-rôles, 550+ tests automatisés, CI complète, déploiement Docker. | Laravel · React · TypeScript · MySQL · Redis · Docker |
-| **XamSambay** | Application mobile en production (MLouma). | Flutter · API REST |
-| **ANCAR** | Application mobile offline-first, déployée et testée sur le terrain. | Flutter · offline-first |
-| **Nawetane Social Solidaire** | Application mobile en production (MLouma). | Flutter · API REST |
-| **Réseaux AVECs du Sénégal** | Application mobile en production (MLouma). | Flutter · API REST |
-| **DefarFeedBack** | Application interne de retours d'expérience (Defar Sci). | Laravel · API REST |
+| Projet | Description | Stack | Liens |
+|---|---|---|---|
+| **XamSambay (Mlouma)** | Plateforme mobile qui met en relation producteurs et acheteurs du monde agricole : prix du marché, géolocalisation, commandes, espace administrateur, chatbot. | Flutter · Laravel API · Firebase | [Google Play](https://play.google.com/store/apps/details?id=com.mlouma) · [App Store](https://apps.apple.com/sn/app/mlouma/id1665994195) |
+| **ANCAR** | Diagnostic agricole pour l'Agence Nationale de Conseil Agricole et Rural : diagnostic, notation, recommandations, synchronisation hors ligne, cartographie. | Flutter · offline-first · API REST | [Google Play](https://play.google.com/store/apps/details?id=com.mlouma.ancar) |
+| **Nawetane Social Solidaire** | Streaming d'événements et de matchs en direct : commentaires temps réel, notifications push, achats de streaming. | Flutter · WebSocket · Firebase | [Google Play](https://play.google.com/store/apps/details?id=net.appdevs.N2S) · [App Store](https://apps.apple.com/sn/app/nawetane-social-solidaire/id6748228760) |
+| **Réseaux AVECs du Sénégal** | Gestion des Associations Villageoises d'Épargne et de Crédit : création d'AVECs, invitations, vérification OTP, tableau de bord. | Flutter · OTP | [Google Play](https://play.google.com/store/apps/details?id=com.appdevs.RAS) · [App Store](https://apps.apple.com/sn/app/ras-r%C3%A9seaux-avecs-du-s%C3%A9n%C3%A9gal/id6754563753) |
+| **Stade de Mbour** | Application du club : actualités, suivi des matchs en direct, billetterie en ligne. | Flutter | [Google Play](https://play.google.com/store/apps/details?id=net.appdevs.stadeMbour) · [App Store](https://apps.apple.com/sn/app/stade-de-mbour/id6742830590) |
+| **MyISEP** | Gestion des enseignements de l'ISEP Abdoulaye Ly de Thiès : emplois du temps, pointage (y compris hors ligne), notes, bulletins, devoirs. Multi-rôles, 550+ tests automatisés, CI, Docker. | Laravel · React · TypeScript · MySQL | privé |
+| **SenMecanique** | Mise en relation d'automobilistes en panne avec des mécaniciens proches : rôles, demandes d'assistance, notifications. | Laravel · Angular · MySQL | [Code](https://github.com/MoussaNdaodev/senMecanique) |
+| **Saint Shoes** | Site e-commerce de sneakers à Dakar : catalogue, panier, navigation fluide. | React · Tailwind CSS · Framer Motion | [Site](https://saintshoes.vercel.app/) |
+| **DefarFeedBack** | Application de gestion interne (Defar Sci). | Laravel · API REST | privé |
 
 ## 🎓 Formation, certifications & communauté
 
-- **Formation** : Master M-ISI (rentrée janvier 2027) · Licence 3, **ESMT** · **DISEP**, major de promotion (2022–2024)
+- **Master M-ISI** — rentrée janvier 2027
+- **Licence Télécommunications & Informatique**, option Développement d'Applications Réparties — **ESMT** (2025–2026) : systèmes distribués, Java, Spring
+- **DISEP Développement d'applications web et mobiles** — **ISEP de Thiès** (2022–2024) : **major de la 11ᵉ promotion**
 - **Certifications** : FORCE-N · Meta · IBM
 - **Événements 2026** : DevFest Dakar · PyCon Senegambia · Hackathon DigiCoop-WA+ · SALTIS
 
@@ -139,8 +149,8 @@ Une application mobile, une API, un produit web ou une architecture à structure
 | 💼 **Current role** | Flutter Mobile Developer at **MLouma** (Dakar) |
 | 🚀 **Also** | Founder & Full-Stack Developer, **Ecosys IT Service** |
 | 🎯 **Focus** | **Offline-first** apps, REST APIs, polished UI/UX |
-| 🎓 **Education** | Bachelor's final year at **ESMT** · **M-ISI** Master's (January 2027) |
-| 🏆 **Distinction** | Top of class, **DISEP** (2022–2024) |
+| 🎓 **Education** | Bachelor's at **ESMT** (Telecoms & Computer Science) · **M-ISI** Master's (January 2027) |
+| 🏆 **Distinction** | Top of the 11th class, **DISEP**, ISEP Thiès (2022–2024) |
 | ☁️ **Heading to** | **Cloud & DevOps** engineering (Docker, CI/CD, Azure / AWS) |
 
 ## 🧭 How I work
@@ -155,51 +165,61 @@ Une application mobile, une API, un produit web ou une architecture à structure
 ## 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,react,ts,js,tailwind,html,css&theme=dark" alt="Flutter, Dart, Kotlin, React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,angular,react,ts,js,tailwind,bootstrap&theme=dark" alt="Flutter, Dart, Firebase, Angular, React, TypeScript, JavaScript, Tailwind CSS, Bootstrap" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=laravel,php,python,django,java,mysql,redis,docker,githubactions,azure,linux,git,figma&theme=dark" alt="Laravel, PHP, Python, Django, Java, MySQL, Redis, Docker, GitHub Actions, Azure, Linux, Git, Figma" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,spring,django,nodejs,mysql,postgres,mongodb,redis,docker,githubactions,linux,git,figma,wordpress&theme=dark" alt="Laravel, PHP, Spring Boot, Django, Node.js, MySQL, PostgreSQL, MongoDB, Redis, Docker, GitHub Actions, Linux, Git, Figma, WordPress" />
 </p>
 
 | Area | Technologies |
 |---|---|
-| **Mobile** | Flutter, Dart, offline-first architectures, Google Play & App Store releases, Capacitor |
-| **Backend** | Laravel (REST APIs, Sanctum, queues), PHP, Django, Java / JEE |
-| **Frontend** | React, TypeScript, Tailwind CSS, PWA |
-| **Data** | MySQL, TiDB, SQLite, Redis |
+| **Mobile** | Flutter, Dart, Firebase, Provider / Riverpod, offline-first architectures, Google Play & App Store releases |
+| **Backend** | Laravel (REST APIs, Sanctum, queues), PHP, Spring Boot, Django, Node.js |
+| **Frontend** | Angular, React, TypeScript, JavaScript, Tailwind CSS, Bootstrap, PWA |
+| **Data** | MySQL, PostgreSQL, MongoDB, TiDB, Redis |
 | **DevOps** | Docker & Compose, GitHub Actions (CI), Caddy / Traefik, Dokploy, Vercel, Laravel Cloud, Linux VPS |
-| **Quality** | Pest / PHPUnit, Vitest, Playwright, static analysis (Larastan), ESLint |
-| **Design** | UML, MERISE, Figma |
+| **Quality** | Pest / PHPUnit, Vitest, Playwright, SonarQube, static analysis (Larastan) |
+| **Design & process** | UML, MERISE, Figma, Agile (Scrum), Git (GitHub / GitLab) |
+| **CMS** | WordPress, Joomla |
 
 ## 💼 Experience
 
 **Flutter Mobile Developer · MLouma** — *2025 → present · Dakar*
-- Design, development and maintenance of production Flutter apps: **XamSambay**, **ANCAR**, **Nawetane Social Solidaire**, **Réseaux AVECs du Sénégal**.
-- Offline-first architectures, REST API integration, releases on Google Play and the App Store.
+- **XamSambay (Mlouma)**: development and maintenance of the platform connecting farmers and buyers (market prices, geolocation, orders, online shop, chatbot).
+- **ANCAR**: offline-first architecture with sync, agricultural diagnosis and scoring engine, interactive maps, PDF export.
+- **Nawetane Social Solidaire**: live match streaming, real-time comments (WebSocket), push notifications (Firebase), subscriptions.
+- **Réseaux AVECs du Sénégal**: redesign of the savings-group management screens, dashboard and OTP sign-in flow.
+- UI redesigns and responsive design, modular architectures, Laravel API integration, Android & iOS releases.
 - Field missions across Senegal: rollout, user training and real-world testing (ANCAR).
 
 **Founder & Full-Stack Developer · Ecosys IT Service** — *December 2025 → present*
 - Custom web and mobile solutions for clients, from requirements analysis to production.
 
-**PHP / Laravel Developer · Defar Sci (Rose Dieng Lab)** — *2024*
+**Laravel / PHP / Angular Web Developer · Defar Sci (Rose Dieng Lab)** — *February → August 2024*
 - Built **DefarFeedBack**, an internal application (Laravel + REST API) that made decision-making about **30%** faster.
 - Technical mentoring of 5 students in PHP and JavaScript for their Bachelor's theses.
+- Built and optimised a WordPress website for a client.
 
 ## 🚀 Featured projects
 
 > Most of my work is done for employers or clients, so the source code is private.
 
-| Project | Description | Stack |
-|---|---|---|
-| **MyISEP** | Academic management platform for a higher-education institute: timetables, attendance check-in (including offline), grades, report cards, assignments. Multi-role, 550+ automated tests, full CI, Docker deployment. | Laravel · React · TypeScript · MySQL · Redis · Docker |
-| **XamSambay** | Mobile app in production (MLouma). | Flutter · REST API |
-| **ANCAR** | Offline-first mobile app, deployed and tested in the field. | Flutter · offline-first |
-| **Nawetane Social Solidaire** | Mobile app in production (MLouma). | Flutter · REST API |
-| **Réseaux AVECs du Sénégal** | Mobile app in production (MLouma). | Flutter · REST API |
-| **DefarFeedBack** | Internal feedback application (Defar Sci). | Laravel · REST API |
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **XamSambay (Mlouma)** | Mobile marketplace connecting farmers and buyers: market prices, geolocation, orders, admin area, chatbot. | Flutter · Laravel API · Firebase | [Google Play](https://play.google.com/store/apps/details?id=com.mlouma) · [App Store](https://apps.apple.com/sn/app/mlouma/id1665994195) |
+| **ANCAR** | Agricultural diagnosis app for Senegal's national agricultural advisory agency: diagnosis, scoring, recommendations, offline sync, maps. | Flutter · offline-first · REST API | [Google Play](https://play.google.com/store/apps/details?id=com.mlouma.ancar) |
+| **Nawetane Social Solidaire** | Live streaming of events and matches: real-time comments, push notifications, paid streams. | Flutter · WebSocket · Firebase | [Google Play](https://play.google.com/store/apps/details?id=net.appdevs.N2S) · [App Store](https://apps.apple.com/sn/app/nawetane-social-solidaire/id6748228760) |
+| **Réseaux AVECs du Sénégal** | Management of village savings and loan associations: group creation, member invitations, OTP verification, dashboard. | Flutter · OTP | [Google Play](https://play.google.com/store/apps/details?id=com.appdevs.RAS) · [App Store](https://apps.apple.com/sn/app/ras-r%C3%A9seaux-avecs-du-s%C3%A9n%C3%A9gal/id6754563753) |
+| **Stade de Mbour** | Football club app: news, live match tracking, online ticketing. | Flutter | [Google Play](https://play.google.com/store/apps/details?id=net.appdevs.stadeMbour) · [App Store](https://apps.apple.com/sn/app/stade-de-mbour/id6742830590) |
+| **MyISEP** | Academic management for ISEP Abdoulaye Ly (Thiès): timetables, attendance check-in (including offline), grades, report cards, assignments. Multi-role, 550+ automated tests, CI, Docker. | Laravel · React · TypeScript · MySQL | private |
+| **SenMecanique** | Connects stranded drivers with nearby mechanics: roles, assistance requests, notifications. | Laravel · Angular · MySQL | [Code](https://github.com/MoussaNdaodev/senMecanique) |
+| **Saint Shoes** | Sneaker e-commerce site in Dakar: catalogue, cart, smooth navigation. | React · Tailwind CSS · Framer Motion | [Website](https://saintshoes.vercel.app/) |
+| **DefarFeedBack** | Internal management application (Defar Sci). | Laravel · REST API | private |
 
 ## 🎓 Education, certifications & community
 
-- **Education**: M-ISI Master's (starting January 2027) · Bachelor's final year, **ESMT** · **DISEP**, top of class (2022–2024)
+- **M-ISI Master's** — starting January 2027
+- **Bachelor's in Telecommunications & Computer Science**, Distributed Application Development track — **ESMT** (2025–2026): distributed systems, Java, Spring
+- **DISEP in Web & Mobile Application Development** — **ISEP Thiès** (2022–2024): **top of the 11th class**
 - **Certifications**: FORCE-N · Meta · IBM
 - **2026 events**: DevFest Dakar · PyCon Senegambia · DigiCoop-WA+ Hackathon · SALTIS
 
